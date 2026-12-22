@@ -1,1 +1,11 @@
-# Python standard library only; no pip packages required.
+# Python standard library only — NO pip packages required.
+#
+# Runtime dependencies required on the test PC:
+# 1. Python 3.10+ (64-bit, tested on 3.13.5) — invoked via `py -3` or `python`
+# 2. Java runtime: JDK 17 or 18 (or JDK 8) on PATH, or passed via `--java`
+# 3. Companion repository: https://github.com/mayurbundela2/LIN-UDS-Master-Analyzer
+#    Specifically `LIN_Library_API_Demo\Python_LIN_Analyzer` containing:
+#      - bridge\APGDT001Bridge.class (+ APGDT001Bridge$1.class)
+#      - lib\ (Microchip SDK JARs + javafx-base-17.0.12-win.jar + jaxb-api-2.3.1.jar)
+#      - protocol\lin_protocol.py and protocol\uds_lin.py
+# 4. Hardware: Microchip APGDT001 LIN Serial Analyzer (built-in Windows USB HID driver)
